@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environment
+.alex/
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# ChromaDB
+chroma_db_*/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+temp/
+
+# Logs
+*.log

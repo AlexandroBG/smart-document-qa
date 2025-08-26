@@ -1,0 +1,31 @@
+# Core Streamlit
+streamlit==1.39.0
+
+# LangChain Core (versiones compatibles entre sí)
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-community==0.2.11
+langchain-google-genai==1.0.6
+google-generativeai==0.5.4
+
+# Document Processing
+pypdf==4.3.1
+PyPDF2==3.0.1
+docx2txt==0.8
+python-docx==1.1.2
+openpyxl==3.1.5
+pandas==2.2.3
+
+# Vector Database
+chromadb==0.5.15
+
+# Security & Crypto
+pycryptodome==3.21.0
+
+# Additional utilities
+numpy==1.26.4
+requests==2.32.3
+typing-extensions==4.12.2
+
+# Optional: For better Word document support (solo Windows)
+python-magic-bin==0.4.14; platform_system == "Windows"
